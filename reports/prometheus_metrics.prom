@@ -1,0 +1,12 @@
+# HELP model_f1 F1 score of the credit model
+# TYPE model_f1 gauge
+model_f1 0.827119
+# HELP model_recall Recall of the credit model
+# TYPE model_recall gauge
+model_recall 0.871429
+# HELP data_drifted_features Number of features detected as drifted
+# TYPE data_drifted_features gauge
+data_drifted_features 2
+# HELP fairness_recall_gap Recall gap between sex groups
+# TYPE fairness_recall_gap gauge
+fairness_recall_gap 0.030000

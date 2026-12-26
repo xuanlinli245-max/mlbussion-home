@@ -1,0 +1,29 @@
+groups:
+  - name: credit-model
+    rules:
+      - alert: CreditModelF1Low
+        expr: model_f1 < 0.75
+        for: 1m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Credit model F1 is below threshold"
+          description: "F1 = {{ $value }}; threshold is 0.75."
+
+      - alert: CreditDataDrift
+        expr: data_drifted_features > 0
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Data drift detected"
+          description: "{{ $value }} features drifted; review the drift report."
+
+      - alert: CreditFairnessRecallGap
+        expr: fairness_recall_gap > 0.10
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Fairness recall gap is high"
+          description: "Recall gap between sex groups = {{ $value }}."

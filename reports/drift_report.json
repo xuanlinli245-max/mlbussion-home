@@ -1,0 +1,120 @@
+{
+  "summary": {
+    "n_features": 20,
+    "n_drifted": 2
+  },
+  "features": {
+    "duration": {
+      "psi": 0.1843376287739732,
+      "ks_pvalue": 0.19377413182798428,
+      "drift": false
+    },
+    "credit_amount": {
+      "psi": 0.23489496318529354,
+      "ks_pvalue": 0.010898770474307597,
+      "drift": true
+    },
+    "installment_commitment": {
+      "psi": 0.05066326019827878,
+      "ks_pvalue": 0.14583808714970725,
+      "drift": false
+    },
+    "residence_since": {
+      "psi": 0.0027617758301799822,
+      "ks_pvalue": 0.9999999999999915,
+      "drift": false
+    },
+    "age": {
+      "psi": 1.0282023297285023,
+      "ks_pvalue": 2.9536135279105846e-05,
+      "drift": true
+    },
+    "existing_credits": {
+      "psi": 0.024421230786110623,
+      "ks_pvalue": 0.5955566401580573,
+      "drift": false
+    },
+    "num_dependents": {
+      "psi": 0.0,
+      "ks_pvalue": 0.966468832071304,
+      "drift": false
+    },
+    "checking_status": {
+      "psi": 0.12483740610142806,
+      "ks_pvalue": null,
+      "drift": false
+    },
+    "credit_history": {
+      "psi": 0.1564565051487901,
+      "ks_pvalue": null,
+      "drift": false
+    },
+    "purpose": {
+      "psi": 0.07442451527665658,
+      "ks_pvalue": null,
+      "drift": false
+    },
+    "savings_status": {
+      "psi": 0.0975181600589548,
+      "ks_pvalue": null,
+      "drift": false
+    },
+    "employment": {
+      "psi": 0.06076277727396867,
+      "ks_pvalue": null,
+      "drift": false
+    },
+    "personal_status": {
+      "psi": 0.02182407381935396,
+      "ks_pvalue": null,
+      "drift": false
+    },
+    "other_parties": {
+      "psi": 0.012856030017680957,
+      "ks_pvalue": null,
+      "drift": false
+    },
+    "property_magnitude": {
+      "psi": 0.09747886319467106,
+      "ks_pvalue": null,
+      "drift": false
+    },
+    "other_payment_plans": {
+      "psi": 0.041285060877546104,
+      "ks_pvalue": null,
+      "drift": false
+    },
+    "housing": {
+      "psi": 0.030990290075735977,
+      "ks_pvalue": null,
+      "drift": false
+    },
+    "job": {
+      "psi": 0.04420863070638131,
+      "ks_pvalue": null,
+      "drift": false
+    },
+    "own_telephone": {
+      "psi": 0.004234855229932898,
+      "ks_pvalue": null,
+      "drift": false
+    },
+    "foreign_worker": {
+      "psi": 0.0034678160628007428,
+      "ks_pvalue": null,
+      "drift": false
+    }
+  },
+  "age_shift": 5,
+  "target_distribution": {
+    "reference": {
+      "1": 560,
+      "0": 240
+    },
+    "drifted": {
+      "0": 60,
+      "1": 60
+    }
+  },
+  "evidently_html": null
+}

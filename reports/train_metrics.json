@@ -1,0 +1,13 @@
+{
+  "roc_auc": 0.7598809523809523,
+  "recall": 0.8714285714285714,
+  "precision": 0.7870967741935484,
+  "f1": 0.8271186440677966,
+  "model": "CatBoostClassifier",
+  "n_train": 800,
+  "n_test": 200,
+  "target_distribution": {
+    "1": 700,
+    "0": 300
+  }
+}
